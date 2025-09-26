@@ -184,15 +184,16 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 # Dashboard Snapshots
 
 ## Page 1: Loan Default & Overview
-![Loan Default Overview](https://github.com/user-attachments/assets/ff1d0df8-46ce-4ee1-b28d-4bc43b25f39d)
+![Loan Default Overview](https://github.com/user-attachments/assets/da9cdc80-9130-444e-a15a-98fb46fc59ab)
 
 
 ## Page 2: Applicant Demographics & Financial Profile  
-![Demographics Profile](https://github.com/user-attachments/assets/651e1af3-a16c-415c-b6ec-e544fc78edae)
+![Demographics Profile](https://github.com/user-attachments/assets/9f35776f-64c0-42e9-86e6-7a6505d32cf5)
+
 
 
 ## Page 3: Financial Risk Metrics
-![Risk Metrics](https://github.com/user-attachments/assets/0ce6910a-b8b6-48b2-bb99-340438013b6a)
+![Risk Metrics](https://github.com/user-attachments/assets/1b8cf440-eb21-42c5-a248-e5d9c8186236)
 
 
 # Key Insights
@@ -206,7 +207,7 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Auto loans: ₹6501M
 - Other purposes: ₹6498M
 
-![Total Loan Portfolio Analysis](https://github.com/user-attachments/assets/f004e796-fa26-4a74-8b91-6752401f7f24)
+![Total Loan Portfolio Analysis](https://github.com/user-attachments/assets/fbfb3a8d-930e-4bad-998e-66fc5cc86185)
 
 **Default Rate by Employment Type:**
 - Unemployed: 29.17% (highest risk segment)
@@ -214,7 +215,8 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Self-employed: 24.62%  
 - Full-time: 20.31% (lowest default rate)
 
-![Default Rate by Employment Type](https://github.com/user-attachments/assets/520f29c6-1019-47ea-99d2-97221fc581c7)
+![Default Rate by Employment Type](https://github.com/user-attachments/assets/aa63f794-55d5-43a2-880b-f776c9cdf6ff)
+
 
 
 ## [2] Demographic Insights
@@ -225,7 +227,7 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Senior Citizens (60+): ₹127,355
 - Teens (≤19): Lowest at ₹126,674
 
-![ Demographic Insights](https://github.com/user-attachments/assets/c30f34b8-6768-4424-9a80-eff6936e0893)
+![ Demographic Insights](https://github.com/user-attachments/assets/ea661800-e68e-42d0-b9d4-a7f7128f7723)
 
 
 **Credit Score Impact:**
@@ -233,7 +235,8 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - High credit scores: ₹127,149 median loan amount
 - Inverse relationship between credit score and loan amount suggests risk-based pricing
 
-![Credit Score Impact](https://github.com/user-attachments/assets/6f29b53c-8435-43cc-a4cc-ab0f0113be97)
+![Credit Score Impact](https://github.com/user-attachments/assets/699de483-e978-4204-8ddb-9bcac0957624)
+
 
 **Education Level Distribution:**
 - Bachelor's degree holders: 64,360 loans (highest volume)
@@ -241,7 +244,8 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Master's degree: 63,541 loans
 - PhD: 63,537 loans
 
-![Credit Score Impact](https://github.com/user-attachments/assets/81f7a3a1-97dd-4bb8-95e3-1c83245eea7d)
+![Credit Score Impact](https://github.com/user-attachments/assets/0a252c58-9fab-47f1-9c2a-f8bc0034becc)
+
 
 ## [3] Financial Risk Trends
 
@@ -250,7 +254,8 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Peak default rate of 11.70% in 2015
 - Loan amount growth showed significant volatility with peaks in 2015 (+1.73%) and 2018 (+1.72%)
 
-![Financial Risk Trends](https://github.com/user-attachments/assets/107bd5d1-05b9-4ad7-b575-682a7272de6a)
+![Financial Risk Trends](https://github.com/user-attachments/assets/d44e2cce-0542-47ce-b63d-9220fdeb4015)
+
 
 
 **Credit Score & Marital Status Analysis:**
@@ -258,7 +263,8 @@ CALCULATE(SUM('Loan_default'[LoanAmount]),DATESYTD('Loan_default'[Loan_Date_DD_M
 - Married individuals across all credit categories show consistent lending patterns
 - Single and divorced applicants show different risk profiles
 
-![Credit Score & Marital Status Analysis](https://github.com/user-attachments/assets/f054bdfc-fc04-4def-9cd9-639e0190b5cb)
+![Credit Score & Marital Status Analysis](https://github.com/user-attachments/assets/23076074-c4de-40f2-a835-4aa6e9efa653)
+
 
 
 ## [4] Risk Management Recommendations
